@@ -1,0 +1,325 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Nuraya – Kurti, Hijab &amp; Modest Wear</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#fbf6f1;--surface:#fff;--ink:#2a1a22;--muted:#7a6670;--brand:#6b1f3a;--brand-ink:#fff;--gold:#b8893f;--soft:#f3e6e4;--line:#ead9d6;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media(prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#1a1015;--surface:#26171e;--ink:#f6ece8;--muted:#b9a2aa;--brand:#d8869f;--brand-ink:#2a1019;--gold:#d9b06a;--soft:#33202a;--line:#432b36}}
+:root[data-theme="dark"]{--bg:#1a1015;--surface:#26171e;--ink:#f6ece8;--muted:#b9a2aa;--brand:#d8869f;--brand-ink:#2a1019;--gold:#d9b06a;--soft:#33202a;--line:#432b36}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth;scroll-padding-top:calc(env(safe-area-inset-top,0px) + 72px)}
+body{background:var(--bg);color:var(--ink);font-family:Jost,system-ui,sans-serif;font-weight:300;line-height:1.65}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--bg);z-index:10}
+h1,h2,h3,.logo{font-family:"Cormorant Garamond",Georgia,serif;font-weight:600;line-height:1.15}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:1120px;margin:auto;padding:0 20px}
+header{position:sticky;top:env(safe-area-inset-top,0px);z-index:11;background:var(--bg);border-bottom:1px solid var(--line)}
+nav{display:flex;align-items:center;justify-content:space-between;height:68px}
+.logo{font-size:30px;letter-spacing:.04em;color:var(--brand)}
+.logo small{display:block;font-family:Jost,sans-serif;font-size:9px;letter-spacing:.35em;color:var(--gold);margin-top:-2px;text-transform:uppercase}
+.links{display:flex;gap:26px;font-size:14px;font-weight:400}
+.links a:hover{color:var(--brand)}
+.btn{display:inline-block;background:var(--brand);color:var(--brand-ink);padding:13px 28px;border-radius:40px;font-weight:500;font-size:14px;letter-spacing:.06em;border:0;cursor:pointer}
+.btn.ghost{background:none;color:var(--brand);border:1px solid var(--brand)}
+.hero{display:grid;grid-template-columns:1.1fr .9fr;gap:40px;align-items:center;padding:64px 0}
+.eyebrow{color:var(--gold);letter-spacing:.3em;font-size:12px;text-transform:uppercase;font-weight:500}
+.hero h1{font-size:clamp(40px,6vw,68px);margin:14px 0 18px}
+.hero h1 em{color:var(--brand);font-style:italic}
+.hero p{color:var(--muted);max-width:460px;margin-bottom:28px}
+.hero .btns{display:flex;gap:12px;flex-wrap:wrap}
+.heroimg{aspect-ratio:4/5;border-radius:200px 200px 24px 24px;overflow:hidden;background:var(--soft);border:1px solid var(--line)}
+.heroimg img,.card img{width:100%;height:100%;object-fit:cover;display:block}
+.strip{background:var(--brand);color:var(--brand-ink);text-align:center;padding:14px;font-size:13px;letter-spacing:.12em}
+section{padding:68px 0}
+.head{text-align:center;margin-bottom:36px}
+.head h2{font-size:clamp(30px,4vw,44px);margin-top:8px}
+.cats{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.cat{background:var(--soft);border-radius:18px;padding:34px 22px;text-align:center;border:1px solid var(--line)}
+.cat h3{font-size:28px;color:var(--brand)}
+.cat p{color:var(--muted);font-size:14px;margin-top:6px}
+.filters{display:flex;gap:10px;justify-content:center;margin-bottom:28px;flex-wrap:wrap}
+.filters button{background:none;border:1px solid var(--line);color:var(--ink);padding:8px 20px;border-radius:30px;font:inherit;font-size:14px;cursor:pointer}
+.filters button.on{background:var(--brand);color:var(--brand-ink);border-color:var(--brand)}
+.grid{display:grid;grid-template-columns:repeat(4,1fr);gap:20px}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:16px;overflow:hidden;display:flex;flex-direction:column}
+.card .ph{aspect-ratio:4/5;background:var(--soft)}
+.card .in{padding:14px 16px 18px;display:flex;flex-direction:column;gap:4px;flex:1}
+.card .tag{font-size:11px;letter-spacing:.2em;color:var(--gold);text-transform:uppercase}
+.card h3{font-size:21px}
+.price{font-weight:500}
+.price s{color:var(--muted);font-weight:300;margin-left:6px;font-size:14px}
+.card .btn{margin-top:auto;text-align:center;padding:10px;font-size:13px}
+.why{display:grid;grid-template-columns:repeat(4,1fr);gap:20px;text-align:center}
+.why div{padding:22px 14px}
+.why b{display:block;font-family:"Cormorant Garamond",serif;font-size:36px;color:var(--gold)}
+.alt{background:var(--soft)}
+.quotes{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.quote{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:24px}
+.quote p{font-family:"Cormorant Garamond",serif;font-size:20px;line-height:1.4}
+.quote span{display:block;margin-top:12px;font-size:13px;color:var(--muted)}
+.contact{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:start}
+form{display:grid;gap:12px}
+input,textarea{width:100%;padding:13px 16px;border:1px solid var(--line);border-radius:12px;background:var(--surface);color:var(--ink);font:inherit}
+footer{background:var(--brand);color:var(--brand-ink);text-align:center;padding:30px 20px;font-size:14px}
+.wa{position:fixed;right:18px;bottom:calc(18px + env(safe-area-inset-bottom,0px));background:#25a244;color:#fff;border-radius:40px;padding:12px 20px;font-weight:500;font-size:14px;z-index:12;box-shadow:0 6px 18px rgba(0,0,0,.25)}
+@media(max-width:860px){.links{display:none}.hero,.contact{grid-template-columns:1fr}.grid{grid-template-columns:repeat(2,1fr)}.why{grid-template-columns:repeat(2,1fr)}.quotes,.cats{grid-template-columns:1fr}.heroimg{max-width:340px;margin:auto}}
+.card{position:relative}.badge{position:absolute;top:10px;left:10px;background:var(--gold);color:#fff;font-size:11px;padding:3px 11px;border-radius:20px;letter-spacing:.08em;z-index:1}
+select{width:100%;padding:13px 16px;border:1px solid var(--line);border-radius:12px;background:var(--surface);color:var(--ink);font:inherit}
+.ov{position:fixed;inset:0;background:rgba(0,0,0,.5);display:none;z-index:19}.ov.on{display:block}
+.drawer{position:fixed;top:0;right:0;bottom:0;width:min(420px,100%);background:var(--bg);z-index:20;transform:translateX(100%);transition:transform .3s;overflow:auto;padding:calc(18px + env(safe-area-inset-top,0px)) 18px calc(18px + env(safe-area-inset-bottom,0px))}.drawer.on{transform:none}
+.dh{display:flex;justify-content:space-between;align-items:center;margin-bottom:10px}.dh h3{font-size:28px}
+.dh button,.q button{background:none;border:1px solid var(--line);color:var(--ink);border-radius:8px;width:30px;height:30px;cursor:pointer;font-size:16px}
+.it{display:flex;gap:10px;align-items:center;padding:10px 0;border-bottom:1px solid var(--line)}.it img{width:52px;height:64px;object-fit:cover;border-radius:8px;background:var(--soft)}.it .t{flex:1;font-size:14px}.q{display:flex;gap:8px;align-items:center}
+.sum{font-size:14px;margin:14px 0}.sum div{display:flex;justify-content:space-between;padding:2px 0}.sum .tt{font-weight:500;font-size:17px;border-top:1px solid var(--line);margin-top:6px;padding-top:8px}
+.note{font-size:13px;color:var(--muted)}
+.modal{position:fixed;inset:0;background:rgba(0,0,0,.55);display:none;z-index:30;align-items:center;justify-content:center;padding:20px}.modal.on{display:flex}.modal>div{background:var(--bg);max-width:620px;max-height:85vh;overflow:auto;border-radius:18px;padding:28px}.modal h3{font-size:30px}.modal h4{margin:14px 0 2px;font-size:16px;font-weight:500}.modal p{font-size:14px;color:var(--muted)}
+#cb{padding:10px 20px}
+</style>
+</head>
+<body>
+
+<script>
+/* ============ EDIT HERE: shob dhoroner info ekhane change korle website update hobe ============ */
+var SITE={
+  brand:"Nuraya",
+  tagline:"Modest fashion, beautifully made",
+  heroTitle:"Grace in every <em>fold</em>",
+  heroText:"Handpicked kurtis, soft premium hijabs and elegant accessories, made for the woman who loves modest style.",
+  whatsapp:"8801817808762",           // country code shoho, + chhara
+  phone:"+880 1700-000000",
+  email:"hello@nuraya.com",
+  facebook:"https://facebook.com/",
+  instagram:"https://instagram.com/",
+  address:"Dhaka, Bangladesh",
+  heroImage:""                        // nijer photo-r link/data bosale seta dekhabe, khali thakle demo
+};
+/* image: "" thakle demo chhobi dekhabe. Nijer photo-r link dile seta dekhabe. */
+var PRODUCTS=[
+  {name:"Rose Chikankari Kurti",cat:"Kurti",price:1850,old:2200,color:"#c97b8e",img:""},
+  {name:"Emerald Cotton Kurti",cat:"Kurti",price:1450,old:0,color:"#2f6b57",img:""},
+  {name:"Ivory Embroidered Kurti",cat:"Kurti",price:2250,old:2600,color:"#d9c7a8",img:""},
+  {name:"Midnight Festive Kurti",cat:"Kurti",price:2650,old:0,color:"#2c2a5a",img:""},
+  {name:"Chiffon Hijab – Blush",cat:"Hijab",price:550,old:700,color:"#e2a9b4",img:""},
+  {name:"Satin Silk Hijab – Plum",cat:"Hijab",price:750,old:0,color:"#6b1f3a",img:""},
+  {name:"Jersey Hijab – Sand",cat:"Hijab",price:450,old:0,color:"#c9b18c",img:""},
+  {name:"Printed Georgette Hijab",cat:"Hijab",price:650,old:800,color:"#5f8a8b",img:""},
+  {name:"Pearl Hijab Pin Set",cat:"Accessories",price:350,old:0,color:"#b8893f",img:""},
+  {name:"Cotton Inner Cap (3 pcs)",cat:"Accessories",price:420,old:0,color:"#a78a95",img:""}
+];
+var REVIEWS=[
+  {t:"The kurti fabric is so soft and the stitching is perfect. Delivery was quick too.",n:"Farzana, Dhaka"},
+  {t:"Best hijab quality I have found online. The colours look exactly like the photos.",n:"Tasnia, Chattogram"},
+  {t:"Beautiful packaging and lovely service. I will order again for Eid.",n:"Mariam, Sylhet"}
+];
+var CURRENCY="৳";
+/* Best Seller: ekhane product-er naam likho (PRODUCTS-er naam-er sathe hubohu mil thakte hobe) */
+var TOP=["Rose Chikankari Kurti","Satin Silk Hijab – Plum","Emerald Cotton Kurti","Chiffon Hijab – Blush"];
+/* Offer: jei product-e old (ager daam) thake, seta auto Offer section-e jabe */
+/* Delivery charge ar payment number */
+var SHIP={dhaka:80,outside:130,free:3000,bkash:"01700-000000",nagad:"01700-000000"};
+/* ============ EDIT SHESH ============ */
+</script>
+
+<header><div class="wrap"><nav>
+  <a href="#top" class="logo"><span id="b1"></span><small>Modest Wear</small></a>
+  <div class="links"><a href="#top-sell">Best Sellers</a><a href="#offers">Offers</a><a href="#shop">Shop</a><a href="#why">Why Us</a><a href="#reviews">Reviews</a><a href="#contact">Contact</a></div>
+  <button class="btn" id="cb">🛍 Cart (<span id="cn">0</span>)</button>
+</nav></div></header>
+
+<main id="top">
+<div class="wrap hero">
+  <div>
+    <div class="eyebrow" id="tag"></div>
+    <h1 id="ht"></h1>
+    <p id="hp"></p>
+    <div class="btns"><a href="#shop" class="btn">Explore Collection</a><a id="waHero" class="btn ghost" target="_blank" rel="noopener">Order on WhatsApp</a></div>
+  </div>
+  <div class="heroimg" id="himg"></div>
+</div>
+<div class="strip">FREE DELIVERY ON ORDERS ABOVE ৳3000 &nbsp;·&nbsp; CASH ON DELIVERY AVAILABLE &nbsp;·&nbsp; EASY EXCHANGE</div>
+
+<section><div class="wrap">
+  <div class="head"><div class="eyebrow">Our World</div><h2>Shop by category</h2></div>
+  <div class="cats">
+    <div class="cat"><h3>Kurti</h3><p>Everyday elegance and festive statements</p></div>
+    <div class="cat"><h3>Hijab</h3><p>Chiffon, satin, jersey and more</p></div>
+    <div class="cat"><h3>Accessories</h3><p>Pins, inner caps and finishing touches</p></div>
+  </div>
+</div></section>
+
+<section class="alt" id="top-sell"><div class="wrap">
+  <div class="head"><div class="eyebrow">Most Loved</div><h2>Top selling products</h2></div>
+  <div class="grid" id="topgrid"></div>
+</div></section>
+
+<section id="offers"><div class="wrap">
+  <div class="head"><div class="eyebrow">Special Prices</div><h2>Offer products</h2></div>
+  <div class="grid" id="offgrid"></div>
+</div></section>
+
+<section class="alt" id="shop"><div class="wrap">
+  <div class="head"><div class="eyebrow">Collection</div><h2>New arrivals</h2></div>
+  <div class="filters" id="filters"></div>
+  <div class="grid" id="grid"></div>
+</div></section>
+
+<section id="why"><div class="wrap">
+  <div class="head"><div class="eyebrow">Promise</div><h2>Why women love <span id="b2"></span></h2></div>
+  <div class="why">
+    <div><b>100%</b>Premium fabric</div>
+    <div><b>2–4</b>Days delivery</div>
+    <div><b>COD</b>Pay on receiving</div>
+    <div><b>7</b>Days easy exchange</div>
+  </div>
+</div></section>
+
+<section class="alt" id="reviews"><div class="wrap">
+  <div class="head"><div class="eyebrow">Happy Customers</div><h2>Kind words</h2></div>
+  <div class="quotes" id="quotes"></div>
+</div></section>
+
+<section id="contact"><div class="wrap contact">
+  <div>
+    <div class="eyebrow">Get in touch</div>
+    <h2 style="font-size:42px;margin:8px 0 14px">Let’s style you</h2>
+    <p style="color:var(--muted);margin-bottom:18px">Message us for sizes, custom orders or wholesale. We reply fast.</p>
+    <p id="ci"></p>
+  </div>
+  <form id="form">
+    <input id="fn" placeholder="Your name" required>
+    <input id="fp" placeholder="Phone number" required>
+    <textarea id="fm" rows="4" placeholder="What are you looking for?"></textarea>
+    <button class="btn" type="submit">Send on WhatsApp</button>
+  </form>
+</div></section>
+</main>
+
+<footer>© <span id="yr"></span> <span id="b3"></span>. All rights reserved. &nbsp;·&nbsp; <a id="fb" target="_blank" rel="noopener">Facebook</a> &nbsp;·&nbsp; <a id="ig" target="_blank" rel="noopener">Instagram</a> &nbsp;·&nbsp; <a href="#" id="pv">Privacy Policy</a></footer>
+<a class="wa" id="waFloat" target="_blank" rel="noopener">Chat on WhatsApp</a>
+
+<div class="ov" id="ov"></div>
+<aside class="drawer" id="cart">
+  <div class="dh"><h3>Your Cart</h3><button id="cx" aria-label="Close">✕</button></div>
+  <div id="items"></div>
+  <p id="done" style="display:none;margin:14px 0"></p>
+  <form id="co">
+    <div class="sum"><div><span>Subtotal</span><span id="sub"></span></div><div><span>Delivery</span><span id="shp"></span></div><div class="tt"><span>Total</span><span id="tot"></span></div></div>
+    <input id="cn1" placeholder="Full name" required>
+    <input id="cp1" type="tel" placeholder="Phone number" required>
+    <textarea id="ca" rows="2" placeholder="Full delivery address" required></textarea>
+    <select id="zone"><option value="dhaka">Inside Dhaka</option><option value="outside">Outside Dhaka</option></select>
+    <select id="pay"><option>Cash on Delivery</option><option>bKash</option><option>Nagad</option></select>
+    <p class="note" id="payn"></p>
+    <button class="btn" type="submit">Place Order</button>
+    <p class="note">Your order is sent to our WhatsApp for confirmation.</p>
+  </form>
+</aside>
+
+<div class="modal" id="pp"><div>
+  <h3>Privacy Policy</h3>
+  <p>We respect your privacy. This page explains how we handle your information when you shop with us.</p>
+  <h4>Information we collect</h4><p>Your name, phone number and delivery address, plus anything you write in an order note or message.</p>
+  <h4>How we use it</h4><p>To confirm and deliver your order, contact you about it, and handle exchanges or support.</p>
+  <h4>Sharing</h4><p>We share only the details needed for delivery with our courier partners. We never sell your information.</p>
+  <h4>Payments</h4><p>We do not collect or store card details on this website. Mobile payments (bKash/Nagad) are made directly to our number.</p>
+  <h4>Your choices</h4><p>You can ask us to correct or delete your details at any time through the contact details on this site.</p>
+  <h4>Contact</h4><p>For any privacy question, message us on WhatsApp or email us.</p>
+  <p style="margin-top:16px"><button class="btn" id="ppx">Close</button></p>
+</div></div>
+
+<script>
+function $(i){return document.getElementById(i)}
+function wa(msg){return "https://wa.me/"+SITE.whatsapp+"?text="+encodeURIComponent(msg)}
+function ph(color,cat){
+  var s='<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 250"><defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".35"/><stop offset="1" stop-color="#000" stop-opacity=".18"/></linearGradient></defs><rect width="200" height="250" fill="#f3e6e4"/><circle cx="100" cy="125" r="95" fill="#fff" opacity=".45"/>';
+  if(cat==="Kurti"){s+='<path d="M70 28L100 44L130 28L165 62L146 88L140 76L146 222L54 222L60 76L54 88L35 62Z" fill="'+color+'"/><path d="M70 28L100 44L130 28L165 62L146 88L140 76L146 222L54 222L60 76L54 88L35 62Z" fill="url(#g)"/><path d="M100 44V222" stroke="#fff" stroke-opacity=".35" stroke-width="2"/>'}
+  else if(cat==="Hijab"){s+='<path d="M100 30C60 30 44 72 50 112C52 152 38 192 28 228L172 228C162 192 148 152 150 112C156 72 140 30 100 30Z" fill="'+color+'"/><path d="M100 30C60 30 44 72 50 112C52 152 38 192 28 228L172 228C162 192 148 152 150 112C156 72 140 30 100 30Z" fill="url(#g)"/><ellipse cx="100" cy="92" rx="30" ry="38" fill="#f1d8c8"/>'}
+  else{s+='<circle cx="100" cy="110" r="42" fill="'+color+'"/><circle cx="100" cy="110" r="42" fill="url(#g)"/><circle cx="86" cy="96" r="10" fill="#fff" opacity=".5"/><rect x="97" y="150" width="6" height="64" rx="3" fill="'+color+'"/>'}
+  return "data:image/svg+xml;utf8,"+encodeURIComponent(s+"</svg>");
+}
+function img(src,alt){var i=document.createElement("img");i.src=src;i.alt=alt;return i}
+document.title=SITE.brand+" – Kurti, Hijab & Modest Wear";
+["b1","b2","b3"].forEach(function(i){$(i).textContent=SITE.brand});
+$("tag").textContent=SITE.tagline;$("ht").innerHTML=SITE.heroTitle;$("hp").textContent=SITE.heroText;
+$("himg").appendChild(img(SITE.heroImage||ph("#8c2f4e","Kurti"),SITE.brand));
+$("waHero").href=wa("Assalamu alaikum, I want to order from "+SITE.brand);
+$("waFloat").href=wa("Assalamu alaikum, I have a question about "+SITE.brand);
+$("fb").href=SITE.facebook;$("ig").href=SITE.instagram;$("yr").textContent=new Date().getFullYear();
+$("ci").innerHTML="📞 "+SITE.phone+"<br>✉️ "+SITE.email+"<br>📍 "+SITE.address;
+var cats=["All"].concat(PRODUCTS.map(function(p){return p.cat}).filter(function(c,i,a){return a.indexOf(c)===i}));
+function render(c){
+  $("filters").innerHTML="";$("grid").innerHTML="";
+  cats.forEach(function(k){var b=document.createElement("button");b.textContent=k;if(k===c)b.className="on";b.onclick=function(){render(k)};$("filters").appendChild(b)});
+  PRODUCTS.filter(function(p){return c==="All"||p.cat===c}).forEach(function(p){
+    var d=document.createElement("div");d.className="card";
+    var ph_=document.createElement("div");ph_.className="ph";ph_.appendChild(img(p.img||ph(p.color,p.cat),p.name));d.appendChild(ph_);
+    var n=document.createElement("div");n.className="in";
+    n.innerHTML='<span class="tag"></span><h3></h3><div class="price"></div>';
+    n.querySelector(".tag").textContent=p.cat;n.querySelector("h3").textContent=p.name;
+    n.querySelector(".price").innerHTML=CURRENCY+p.price.toLocaleString("en-US")+(p.old?"<s>"+CURRENCY+p.old.toLocaleString("en-US")+"</s>":"");
+    var a=document.createElement("button");a.className="btn add";a.textContent="Add to Cart";a.setAttribute("data-n",p.name);
+    n.appendChild(a);d.appendChild(n);$("grid").appendChild(d);
+  });
+}
+render("All");
+REVIEWS.forEach(function(r){var q=document.createElement("div");q.className="quote";q.innerHTML="<p></p><span></span>";q.querySelector("p").textContent="“"+r.t+"”";q.querySelector("span").textContent="— "+r.n;$("quotes").appendChild(q)});
+$("form").onsubmit=function(e){e.preventDefault();window.open(wa("Name: "+$("fn").value+"\nPhone: "+$("fp").value+"\n"+$("fm").value),"_blank")};
+</script>
+<script>
+var cart={};
+function P(n){return PRODUCTS.filter(function(p){return p.name===n})[0]}
+function money(v){return CURRENCY+v.toLocaleString("en-US")}
+function tog(on){$("cart").classList.toggle("on",on);$("ov").classList.toggle("on",on)}
+function badge(c,t){var b=document.createElement("span");b.className="badge";b.textContent=t;c.insertBefore(b,c.firstChild);return c}
+function fill(){
+  Array.prototype.slice.call($("grid").children).forEach(function(c){
+    var n=c.querySelector(".add").getAttribute("data-n"),p=P(n);
+    if(TOP.indexOf(n)>-1)$("topgrid").appendChild(badge(c.cloneNode(true),"Best Seller"));
+    if(p.old>p.price)$("offgrid").appendChild(badge(c.cloneNode(true),"-"+Math.round(100-p.price*100/p.old)+"%"));
+  });
+}
+function ship(sub){return !sub||sub>=SHIP.free?0:($("zone").value==="dhaka"?SHIP.dhaka:SHIP.outside)}
+function draw(){
+  var box=$("items"),sub=0,cnt=0;box.innerHTML="";
+  Object.keys(cart).forEach(function(n){
+    var p=P(n),q=cart[n];sub+=p.price*q;cnt+=q;
+    var r=document.createElement("div");r.className="it";
+    r.innerHTML='<img alt=""><div class="t"><b></b><br><span></span></div><div class="q"><button type="button">−</button><span></span><button type="button">+</button></div>';
+    r.querySelector("img").src=p.img||ph(p.color,p.cat);
+    r.querySelector("b").textContent=n;r.querySelector(".t span").textContent=money(p.price)+" × "+q;
+    var bs=r.querySelectorAll("button");r.querySelector(".q span").textContent=q;
+    bs[0].onclick=function(){cart[n]--;if(cart[n]<1)delete cart[n];draw()};
+    bs[1].onclick=function(){cart[n]++;draw()};
+    box.appendChild(r);
+  });
+  if(!cnt&&$("done").style.display==="none")box.innerHTML='<p class="note" style="margin:20px 0">Your cart is empty. Add something lovely!</p>';
+  var sh=ship(sub);
+  $("sub").textContent=money(sub);$("shp").textContent=sh?money(sh):"Free";$("tot").textContent=money(sub+sh);
+  $("cn").textContent=cnt;$("co").style.display=cnt?"grid":"none";
+  var py=$("pay").value;$("payn").textContent=py==="bKash"?"Send payment to bKash "+SHIP.bkash+" and share the TrxID on WhatsApp.":py==="Nagad"?"Send payment to Nagad "+SHIP.nagad+" and share the TrxID on WhatsApp.":"Pay in cash when you receive your order.";
+}
+fill();draw();
+document.addEventListener("click",function(e){var b=e.target.closest(".add");if(b){var n=b.getAttribute("data-n");cart[n]=(cart[n]||0)+1;$("done").style.display="none";draw();tog(true)}});
+$("cb").onclick=function(){tog(true)};$("cx").onclick=$("ov").onclick=function(){tog(false)};
+$("zone").onchange=$("pay").onchange=draw;
+$("pv").onclick=function(e){e.preventDefault();$("pp").classList.add("on")};
+$("ppx").onclick=function(){$("pp").classList.remove("on")};
+$("co").onsubmit=function(e){
+  e.preventDefault();
+  var sub=0,lines=[];
+  Object.keys(cart).forEach(function(n){var p=P(n);sub+=p.price*cart[n];lines.push("• "+n+" x"+cart[n]+" = "+money(p.price*cart[n]))});
+  var sh=ship(sub),id="NUR"+String(Date.now()).slice(-6);
+  var msg="NEW ORDER "+id+"\n"+lines.join("\n")+"\nSubtotal: "+money(sub)+"\nDelivery: "+(sh?money(sh):"Free")+"\nTotal: "+money(sub+sh)+"\n\nName: "+$("cn1").value+"\nPhone: "+$("cp1").value+"\nAddress: "+$("ca").value+" ("+$("zone").selectedOptions[0].text+")\nPayment: "+$("pay").value;
+  window.open(wa(msg),"_blank");
+  cart={};$("co").reset();
+  $("done").style.display="block";$("done").textContent="✅ Thank you! Your order "+id+" is ready. Please press Send in WhatsApp to confirm it with us.";
+  draw();
+};
+</script>
+</body>
+</html>
